@@ -1,20 +1,41 @@
 body {
   background: gray;
   font-family: sans-serif;
+  font-size: 16px;
 }
 
 .card {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 10px 10px 2px 10px;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  margin-bottom: 10px;
+  padding: 10px 10px 10px 10px;
 }
 
 button {
   background: white;
+  padding: 5px 15px 5px 15px ;
+  border: 2px solid;
+  border-color: gray black black gray;
+  /* TRBL */
+}
+
+.card .title {
+  font-size:clamp(1rem, 2vw, 1.5rem);
+}
+
+.button-container{
+  text-align: center;
+}
+
+.button-container button{
+  display: block; 
+  margin: 0 auto;
 }
